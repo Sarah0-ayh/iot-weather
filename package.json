@@ -1,0 +1,25 @@
+{
+  "name": "part3-iot-weather",
+  "version": "1.0.0",
+  "description": "IoT Weather Monitoring Web Application (Node.js + Express + MongoDB)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "axios": "^1.22.0",
+    "express": "^4.22.3",
+    "mongoose": "^8.24.15"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

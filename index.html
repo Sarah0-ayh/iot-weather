@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IoT Weather Monitor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>IoT Weather Monitoring</h1>
+    <p class="subtitle">Temperature and humidity collection system</p>
+
+    <section class="card" id="current">
+      <h2>Current Reading</h2>
+      <div class="values">
+        <div><span id="temp">--</span><small>&deg;C</small><label>Temperature</label></div>
+        <div><span id="hum">--</span><small>%</small><label>Humidity</label></div>
+      </div>
+      <p id="time" class="muted">No data yet</p>
+      <button id="fetchBtn">Fetch Now</button>
+      <p id="status" class="muted"></p>
+    </section>
+
+    <section class="card">
+      <h2>Last 24 Hours</h2>
+      <table>
+        <thead>
+          <tr><th>Time</th><th>Temperature (&deg;C)</th><th>Humidity (%)</th></tr>
+        </thead>
+        <tbody id="last24Body"></tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>All Stored Readings</h2>
+      <table>
+        <thead>
+          <tr><th>Time</th><th>Temperature (&deg;C)</th><th>Humidity (%)</th><th></th></tr>
+        </thead>
+        <tbody id="allBody"></tbody>
+      </table>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
